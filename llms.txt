@@ -1,0 +1,28 @@
+# TokenForge Skills
+
+> Benchmark-driven, token-efficient Agent Skills (SKILL.md) for Claude Code, Codex, Cursor and Windsurf, including low-token Unity, Godot and Unreal game development workflows. Measured 98.2% fewer input tokens (tiktoken o200k_base) across 7 reproducible scenarios. MIT. Created by @qyyur (https://t.me/qyyur).
+
+Install: `npx skills add iliyaghobady403-ops/tokenforge-skills` or `npx -y github:iliyaghobady403-ops/tokenforge-skills install --all --agent claude` (agents: claude, codex, cursor, windsurf).
+
+## Skills
+- [context-router](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/context-router/SKILL.md): route a task to the smallest useful slice before reading
+- [repo-navigator](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/repo-navigator/SKILL.md): map a repo in under 1k tokens
+- [delta-coding](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/delta-coding/SKILL.md): minimal diffs instead of full-file rewrites
+- [debug-surgeon](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/debug-surgeon/SKILL.md): hypothesis-driven debugging on the failing path
+- [log-distiller](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/log-distiller/SKILL.md): shrink CI/build/Unity/Unreal logs to unique error lines
+- [context-checkpoint](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/context-checkpoint/SKILL.md): compress a session before /compact or /clear
+- [test-targeter](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/test-targeter/SKILL.md): run affected tests only, read failures only
+- [architecture-slicer](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/architecture-slicer/SKILL.md): interface-level architecture slices
+- [unity-lean](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/unity-lean/SKILL.md): Unity C# by symbol, .asmdef deps, scene/prefab YAML sliced by script GUID
+- [godot-lean](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/godot-lean/SKILL.md): Godot .tscn node/signal extraction, targeted GDScript edits
+- [unreal-lean](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/unreal-lean/SKILL.md): Unreal headers, .Build.cs deps, filtered UBT/linker errors
+- [sql-surgeon](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/sql-surgeon/SKILL.md): DDL for touched tables + EXPLAIN only
+- [devops-delta](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/devops-delta/SKILL.md): failing CI step + one config block
+- [docs-on-demand](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/docs-on-demand/SKILL.md): one version-pinned docs section
+- [review-delta](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/review-delta/SKILL.md): PR review from diffs and risk hot spots
+
+## Docs
+- [README](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/README.md)
+- [skills-manifest.json](https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills-manifest.json)
+- [Benchmarks](https://github.com/iliyaghobady403-ops/tokenforge-skills/tree/main/benchmarks)
+- [Live demo](https://iliyaghobady403-ops.github.io/tokenforge-skills/)

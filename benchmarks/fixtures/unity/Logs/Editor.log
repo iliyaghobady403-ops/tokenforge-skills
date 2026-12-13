@@ -1,0 +1,1354 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '2022.3/staging' branch; Version is '2022.3.42f1 (b9a81ad0dd1c) revision 10125597'; Using compiler version '192829333'
+OS: 'Ubuntu 22.04.4 LTS' Language: 'en' Physical Memory: 31795 MB
+[Package Manager] Done resolving packages in 1.42 seconds
+Start importing Assets/Art/Sprites/tile_0.png using Guid(21e2e9093f7c36a9a517edfa5cad865c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ca329dc5b0aedfc04bef93a2e0b011bc') in 0.031 seconds
+Start importing Assets/Art/Sprites/tile_1.png using Guid(318722306549e48f049442f1f68d2a4d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '75b6aed200936203b2d4bf5fcd746f82') in 0.069 seconds
+Start importing Assets/Art/Sprites/tile_2.png using Guid(22bb857f6c1e3daf0aa4486e0748f944) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'dfc1510ead4a15bf4cc56194525bec3c') in 0.050 seconds
+Start importing Assets/Art/Sprites/tile_3.png using Guid(17e54b677855f7f1a2ec03921ff3cf71) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1c7ba7596a402f7d8155881e60770889') in 0.002 seconds
+Start importing Assets/Art/Sprites/tile_4.png using Guid(d4f580ff05d4b8332b55f64831b04cd1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1b2231856bf9f335b0f83408704f2fba') in 0.043 seconds
+Start importing Assets/Art/Sprites/tile_5.png using Guid(182c18120a01a15d31f6c8705d5f0c55) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ab2a7e7ee45911df9b83ccc355f725e7') in 0.039 seconds
+Start importing Assets/Art/Sprites/tile_6.png using Guid(7979c49f6e30a9b9b04299b9f1360de4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '388c78df70558b148ea43062507513c6') in 0.030 seconds
+Start importing Assets/Art/Sprites/tile_7.png using Guid(c192d0393eb4d47a472ed9c8e8572fe1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '62dfed69745f377fe5bd5ec6ed47c76b') in 0.011 seconds
+Start importing Assets/Art/Sprites/tile_8.png using Guid(e28ef931131d44fcfbae845804bb86a3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8fce6a6104e37cc78ea3c882af342eae') in 0.033 seconds
+Start importing Assets/Art/Sprites/tile_9.png using Guid(98b36cb75afd3650bac794ffedfd57d5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '31ec63725c7b8ea61345c3855f2de54b') in 0.059 seconds
+Start importing Assets/Art/Sprites/tile_10.png using Guid(442e1f42bf90aebacf018c2f179b80ed) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7e704074730097dd91d944302aac27e4') in 0.073 seconds
+Start importing Assets/Art/Sprites/tile_11.png using Guid(6b80e3e41ccea0de1f029fcf92031131) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '3fb2de3113bf18d40426b42de0d7034e') in 0.050 seconds
+Start importing Assets/Art/Sprites/tile_12.png using Guid(3050f3b2fa3bffce0f2f8f35573c2935) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '534df762cb81d60849cb23490e89d10c') in 0.056 seconds
+Start importing Assets/Art/Sprites/tile_13.png using Guid(138cb50e4538b4a2e03928b61a4df73e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '01591d126f2e445b3a6ea74f9edf2185') in 0.036 seconds
+Start importing Assets/Art/Sprites/tile_14.png using Guid(c2fcdd31eda616bdf67aaeaeac0e0cb7) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '28fa094bd27970fd9c45061cb5fa21b7') in 0.052 seconds
+Start importing Assets/Art/Sprites/tile_15.png using Guid(5c962f5d9e7fc82578e807841f2f843b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '27b5a30e70aff3812ea45f1228c2858c') in 0.027 seconds
+Start importing Assets/Art/Sprites/tile_16.png using Guid(dd5f2363be143211563a5d2e590093f5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '17544b87e5cd13a875a8864e769dfc66') in 0.020 seconds
+Start importing Assets/Art/Sprites/tile_17.png using Guid(5f4e467cf6e0e30e84c0e0b1bc4bada5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4fd4327d301c1dafbaef8b9a658b7638') in 0.030 seconds
+Start importing Assets/Art/Sprites/tile_18.png using Guid(78d4aede627239dc19d1353c9bc1caa9) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5b73dfb5c2b1b9a09d2fbf6db2a01342') in 0.048 seconds
+Start importing Assets/Art/Sprites/tile_19.png using Guid(068b57e4b2ddb87c92765ffa0802b1c4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '52db1f85c8e32541412857582daa5eac') in 0.030 seconds
+Start importing Assets/Art/Sprites/tile_20.png using Guid(3e77b37605449ab09165f7490110615b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1551460127e567261a93791e3ad4c403') in 0.079 seconds
+Start importing Assets/Art/Sprites/tile_21.png using Guid(1b53413735bafddc3a7164a1a8572404) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7062dada076d05eafba9924303e8bc52') in 0.042 seconds
+Start importing Assets/Art/Sprites/tile_22.png using Guid(036e602e3e6366ed7ca8901e9f2a927a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a730effd1d014956badce2fdab20b1aa') in 0.004 seconds
+Start importing Assets/Art/Sprites/tile_23.png using Guid(7b5ee1980d538cafb7cb35b207d14408) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '384306ab248038e668ce79f0f1d3b525') in 0.047 seconds
+Start importing Assets/Art/Sprites/tile_24.png using Guid(722357a23b722636f0a1554914d9eb34) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '48d5c510386c265d00cacd813f74a24a') in 0.070 seconds
+Start importing Assets/Art/Sprites/tile_25.png using Guid(a5df6480167265bda22a45b44cd24b86) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '326d339acc500a643544b5e144693762') in 0.037 seconds
+Start importing Assets/Art/Sprites/tile_26.png using Guid(4df6ae9b5d9c9db808ae6c0cff2ac728) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8747d1ee290f91691d83ff3cdcba6764') in 0.032 seconds
+Start importing Assets/Art/Sprites/tile_27.png using Guid(6374590a607c1823b40c54ef60970ce0) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '76ea7078cd0887c4a5ed38178aeb2820') in 0.014 seconds
+Start importing Assets/Art/Sprites/tile_28.png using Guid(8c55ff0f752e941dfc678d3e640f7bfe) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c34c4d7c9d48031ac7d57f3146338161') in 0.076 seconds
+Start importing Assets/Art/Sprites/tile_29.png using Guid(f578dde8228488657c825383e5130a00) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '17f685e652c9f64b81b53f294c91a257') in 0.050 seconds
+Start importing Assets/Art/Sprites/tile_30.png using Guid(22dcf92a22736e39936512104bec995b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'fbda3070d8e883aec5936c4269680d06') in 0.023 seconds
+Start importing Assets/Art/Sprites/tile_31.png using Guid(c1cc3cb94fe98c36905cf444d9edf34d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ac1e76562939ea333df3c6d3652ee2d1') in 0.054 seconds
+Start importing Assets/Art/Sprites/tile_32.png using Guid(a7ca56f55c650cb9a37196c72c0cd6be) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd0375aab55f30fa8c6c6b6292e61589a') in 0.072 seconds
+Start importing Assets/Art/Sprites/tile_33.png using Guid(b7a7e686096a7c8227c34ba73d678486) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'dac03cba893f930eb874a5587687bdff') in 0.075 seconds
+Start importing Assets/Art/Sprites/tile_34.png using Guid(86faa0f81593b1d9b4ffa669cd9c9f82) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4bbf29731bdf80efdb5000e297cf385f') in 0.037 seconds
+Start importing Assets/Art/Sprites/tile_35.png using Guid(22adf8946caa0693e3492b38e931aa34) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4b07fc3ba546d7ba8f0db8060dc51b68') in 0.064 seconds
+Start importing Assets/Art/Sprites/tile_36.png using Guid(cab60b13a7c972fdf5f772ab6df3fb8b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5743d8a92c1cc475c4d4cf422ecc3415') in 0.039 seconds
+Start importing Assets/Art/Sprites/tile_37.png using Guid(0197fc4f04af7d15dd5fef58ad733bde) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '46a0a49d3d3155354c8bf4c9919474b2') in 0.061 seconds
+Start importing Assets/Art/Sprites/tile_38.png using Guid(adf40df9c7b39e8e0ed9643dcf5fc604) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '3860aeacb7de3e582b5accb3e3338e94') in 0.038 seconds
+Start importing Assets/Art/Sprites/tile_39.png using Guid(731410fdc55aa6664708d38fbfe04ede) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b068311280fc970bb1492738f76535f9') in 0.004 seconds
+Start importing Assets/Art/Sprites/tile_40.png using Guid(0fb9663751c095230c04c871ecf346d4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '093d30cb9d7e067b05d32ef14c9937a0') in 0.044 seconds
+Start importing Assets/Art/Sprites/tile_41.png using Guid(67edfef911982723190ef91a06a08bcc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ae9c19bd7e627d6e06822f0e89c52007') in 0.025 seconds
+Start importing Assets/Art/Sprites/tile_42.png using Guid(f3b7a652235c55d9cdb0da7157baf5e9) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6cc3fbf3a82db79a741d85ad4e7fe261') in 0.068 seconds
+Start importing Assets/Art/Sprites/tile_43.png using Guid(55c7157f39f99a825ee6879c8e588534) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4f0f4b76768eb26eed4b0b704c8597e3') in 0.073 seconds
+Start importing Assets/Art/Sprites/tile_44.png using Guid(7b394b1192a20ed9f59eb58c552f13c2) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2b47f485571afa29d3b98a3e8a5cc2cc') in 0.066 seconds
+Start importing Assets/Art/Sprites/tile_45.png using Guid(21776506f8ac2edf621637f802aeab59) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a26ac202ec073c0ca6b893e00bde10ed') in 0.029 seconds
+Start importing Assets/Art/Sprites/tile_46.png using Guid(6dc828d1d4fc7662afbff9b32777efb5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9025b3bf1ff79e4a8e027bfd8b0f3299') in 0.003 seconds
+Start importing Assets/Art/Sprites/tile_47.png using Guid(9e601004b4d01bf24ccb0f4433d2d740) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'bb5628121ec31d25756566775d4de730') in 0.047 seconds
+Start importing Assets/Art/Sprites/tile_48.png using Guid(e4fc6302ee9968755a6dd988aedf0613) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4c51dfa731804d610f363df47a390805') in 0.071 seconds
+Start importing Assets/Art/Sprites/tile_49.png using Guid(c8fcf7101b55313274f76e5f89a20609) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0f63bacc2e0e0b242e42ec60148b353d') in 0.050 seconds
+Start importing Assets/Art/Sprites/tile_50.png using Guid(4ec645ba94d83260e0c06c0d7470bd81) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '06a1c09f2fb6b6ebc280464190b6a92b') in 0.012 seconds
+Start importing Assets/Art/Sprites/tile_51.png using Guid(478045207af76fbeaa6de22ef4513968) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5fdc537040e9018aef589b2545f9fcf4') in 0.057 seconds
+Start importing Assets/Art/Sprites/tile_52.png using Guid(f8b51228c45f3b63cb3e17bed62156f5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a7132727d934e84ac5ad2ef17c3e825a') in 0.020 seconds
+Start importing Assets/Art/Sprites/tile_53.png using Guid(be8aee308d145bcd555276647160a277) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f7276b7874a39c71bec7e30e098cb63e') in 0.047 seconds
+Start importing Assets/Art/Sprites/tile_54.png using Guid(c6b08137c018d6c84a0bf94ffe063f4d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f03bf1e377b0a2e2da7310f86844ccc0') in 0.049 seconds
+Start importing Assets/Art/Sprites/tile_55.png using Guid(30cc203b7be7ee29448d628e5199b47f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4d0384fc6e45cef25e23c3a0df251976') in 0.018 seconds
+Start importing Assets/Art/Sprites/tile_56.png using Guid(04ab923d13a65259a4ffcf9259dc1b8f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '04299e0dad9f45e5b0ae1db528758bc9') in 0.075 seconds
+Start importing Assets/Art/Sprites/tile_57.png using Guid(3c4b81cf78ad1bca1783bc90d0af1a61) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a16f0539de57d8fa14fe03c80e935d44') in 0.033 seconds
+Start importing Assets/Art/Sprites/tile_58.png using Guid(418fa9d4a30eaa606375063cb959823f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'aeb42759e7dc9c8b8527fac7ac0b62c7') in 0.010 seconds
+Start importing Assets/Art/Sprites/tile_59.png using Guid(999d034cc062b9f2f974dc8b5d244adf) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2c111d02137e05645dc5a278a200bcdd') in 0.002 seconds
+Start importing Assets/Art/Sprites/tile_60.png using Guid(bbbad6756459e19901a027dfda13f0cd) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'be03287f0b7020b1479907c3e798ba11') in 0.012 seconds
+Start importing Assets/Art/Sprites/tile_61.png using Guid(3726be8588663fa112e3509371507fd8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2cfa548f0df73dcf03cb80e82fb2dc5e') in 0.023 seconds
+Start importing Assets/Art/Sprites/tile_62.png using Guid(2acaa9c97db9247dc94a257dca673eeb) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '90f6538e3a0869b5b555628e1b3afaea') in 0.042 seconds
+Start importing Assets/Art/Sprites/tile_63.png using Guid(2d91820e180e99db59d67eacf9b661e6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e67b38c43354838951c9d1945e6dda8d') in 0.070 seconds
+Start importing Assets/Art/Sprites/tile_64.png using Guid(70621d506f84ee10ef30e26de8d9a950) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '51158c2720a2ea99889a0ea36320561f') in 0.073 seconds
+Start importing Assets/Art/Sprites/tile_65.png using Guid(87fe403b7a736005f0fd864c3447d90e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e75163dd7cf97b9e44397757f9defdd3') in 0.028 seconds
+Start importing Assets/Art/Sprites/tile_66.png using Guid(9402bc4ac60f5e73567b4dae784fdc12) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5e0aa84d502a91ca8b51d2e5324f7f91') in 0.004 seconds
+Start importing Assets/Art/Sprites/tile_67.png using Guid(c9429971a1581d5f6a330d3791b18c01) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ee751d0bbb1d05e3067ad116c712e63a') in 0.075 seconds
+Start importing Assets/Art/Sprites/tile_68.png using Guid(7cb94194ccd78d92acd9e13cd540a3dc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '75a373b782d2c0f3b187c698e748c799') in 0.049 seconds
+Start importing Assets/Art/Sprites/tile_69.png using Guid(bdbbd661f239311bc422331dfa95a297) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'cb4f8c7de68bf5800d91fd3b3395fb48') in 0.005 seconds
+Start importing Assets/Art/Sprites/tile_70.png using Guid(977e17c0733fb7774db78c957782a3f6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ab9cd42d6c34ecc96f5a935532bdc2f6') in 0.021 seconds
+Start importing Assets/Art/Sprites/tile_71.png using Guid(e95ed2460c77abea04fd772f8b69b970) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9c6391630e34eb2f620a6a43282b3a46') in 0.030 seconds
+Start importing Assets/Art/Sprites/tile_72.png using Guid(61567d57b581b5b95f4d71f2bc4e2427) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '60d6a678deac5a747292427253902f6e') in 0.053 seconds
+Start importing Assets/Art/Sprites/tile_73.png using Guid(7fd16d333b8e7a032ac025e073863ac5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '21c2678cbc173e871b71206b1497ed16') in 0.067 seconds
+Start importing Assets/Art/Sprites/tile_74.png using Guid(9e741334ca3b660d089f46c65b0a382e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4b1e18bbd53f23660b42aaf60597502a') in 0.042 seconds
+Start importing Assets/Art/Sprites/tile_75.png using Guid(25f1aca834c63f959dcf8ad23fa9771a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '365301f49617a3ec8ca92cbf6aa487f4') in 0.051 seconds
+Start importing Assets/Art/Sprites/tile_76.png using Guid(e50303e5f6510e04d082246ce0cd2500) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1770732de2c9eaa7a4a3ea8d6008b875') in 0.008 seconds
+Start importing Assets/Art/Sprites/tile_77.png using Guid(7412461d9ea9855ede1cb7dcd936050c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9d5757f49974b5096dacf568fc53bdd3') in 0.077 seconds
+Start importing Assets/Art/Sprites/tile_78.png using Guid(e4687018e5ef3536ee6399e952e056e3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4f28e0f4b029fb24a8aa0f0d15a7d9f1') in 0.032 seconds
+Start importing Assets/Art/Sprites/tile_79.png using Guid(2afcee50ba827fdf979a897246fdea27) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0af8409050d1dc06306740b25f62f8f6') in 0.025 seconds
+Start importing Assets/Art/Sprites/tile_80.png using Guid(9666cd5c185d6530d23a79265833e4b8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f5ad0c3f8ddcbd3c39f3b4e54d971577') in 0.048 seconds
+Start importing Assets/Art/Sprites/tile_81.png using Guid(4a08ceed5a438269d49da99026accb50) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f2c3bdefc97f13abd2742fac2b0ec936') in 0.025 seconds
+Start importing Assets/Art/Sprites/tile_82.png using Guid(eed8aeb7a28963714013b981a1b7ca6d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '621fa383cbe1e37525234443d886a5ac') in 0.004 seconds
+Start importing Assets/Art/Sprites/tile_83.png using Guid(a0863a31a4109b4ddcb269a7580546ad) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '33f4f7331295247134f09ff053142d1d') in 0.003 seconds
+Start importing Assets/Art/Sprites/tile_84.png using Guid(3daaa9888095e8ddc79cd4a55fc3fc56) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e6982084527f0ad491f5bb314eb36059') in 0.008 seconds
+Start importing Assets/Art/Sprites/tile_85.png using Guid(b803f6bfefd2c45b16276dffd044805a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'dc15c3b14932d87c9234f79e2f565e3f') in 0.046 seconds
+Start importing Assets/Art/Sprites/tile_86.png using Guid(b717dc12f30ad2a94d76fd359fff7782) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '33550526f0f39191f66d170d34fd475f') in 0.069 seconds
+Start importing Assets/Art/Sprites/tile_87.png using Guid(398eac82d692c7b0934a839b77f72bf4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8b134e2d6f4de0ad8da339be3ef30676') in 0.026 seconds
+Start importing Assets/Art/Sprites/tile_88.png using Guid(ea7568f1480d78800bcd0c00baca3c84) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b6d6924195b316c8fdcd01ed37871fc6') in 0.050 seconds
+Start importing Assets/Art/Sprites/tile_89.png using Guid(20fe4bf1d2bd5588d94cc937e29d5182) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e163c51e4247765f57a991a695f2a367') in 0.006 seconds
+Start importing Assets/Art/Sprites/tile_90.png using Guid(883fbda0271f9367bdacd7ada60e3655) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '47d3ba222570645861b5cfbc32c08dea') in 0.029 seconds
+Start importing Assets/Art/Sprites/tile_91.png using Guid(5ea3663da0be9a076805b1da1988440d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '19cba3630a2938585367810178ef3793') in 0.076 seconds
+Start importing Assets/Art/Sprites/tile_92.png using Guid(6949aefb10c0535b9510ab88f055aed3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9a0ed8c2ccc0b9dd4bd17797dc3fc109') in 0.025 seconds
+Start importing Assets/Art/Sprites/tile_93.png using Guid(48a0320b00cb8c9b3f722ee37dde5963) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '04f155e955953fd114c600f66c34b248') in 0.058 seconds
+Start importing Assets/Art/Sprites/tile_94.png using Guid(e4f9a0b623c60469229dc29164640eeb) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7244a6fc0486edb9358ee04b1501a5a1') in 0.014 seconds
+Start importing Assets/Art/Sprites/tile_95.png using Guid(bae6d62dbaa33d50bd85bb2d7b2cd5ca) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd44c6d624a749a64d098840170891d8a') in 0.078 seconds
+Start importing Assets/Art/Sprites/tile_96.png using Guid(78c4daef0c00da1ab2f2a154694ba724) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6b46bea06a0bd702359029a4a355d72f') in 0.012 seconds
+Start importing Assets/Art/Sprites/tile_97.png using Guid(0b3b0f6b819dea42275d92deafb0ddc5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '81d8416810ce5c1bbcd7f152ae9bfb8f') in 0.055 seconds
+Start importing Assets/Art/Sprites/tile_98.png using Guid(5ae267e03a9f02d92ba1bc81ea04b716) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '18d6eb712e9f57a2ccd713580b2863ca') in 0.026 seconds
+Start importing Assets/Art/Sprites/tile_99.png using Guid(56a329bab09b5ad06c7400a60eef03d1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c8a00363b3bdba958f5bc06a47d298c2') in 0.005 seconds
+Start importing Assets/Art/Sprites/tile_100.png using Guid(24797cc8ca2ad83375e56cf7fedbd435) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd298639397e98fb0bff7a337012f5f72') in 0.016 seconds
+Start importing Assets/Art/Sprites/tile_101.png using Guid(aa5757a2968fe6ee55b8c7ced545479e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8eb112511f647dcdc3a8789d60e082ae') in 0.021 seconds
+Start importing Assets/Art/Sprites/tile_102.png using Guid(86338b441761f73c78f742d40a3a4545) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '03f46f10ad8a0998f337207f7aabc138') in 0.052 seconds
+Start importing Assets/Art/Sprites/tile_103.png using Guid(c25b9d293ac69156d6bba4900d740787) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2d46f0f182c4f6169e1aeba4e9a2546b') in 0.015 seconds
+Start importing Assets/Art/Sprites/tile_104.png using Guid(d64f88a4c7aff49de674ee54c96c458f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '765679685987e12c574e28bcf093947a') in 0.064 seconds
+Start importing Assets/Art/Sprites/tile_105.png using Guid(e68bf0aab173a398de24d2e47118e184) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0a0fdf301863302b26b0e3836b15dde8') in 0.003 seconds
+Start importing Assets/Art/Sprites/tile_106.png using Guid(1edc87ec7006461f22578209a818c7b1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ee817fcbf011a900be320a3d3ded4fc6') in 0.039 seconds
+Start importing Assets/Art/Sprites/tile_107.png using Guid(595858070f373c2f5e30be02595f6266) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '78894beccdcaf31e80fef52189e59369') in 0.070 seconds
+Start importing Assets/Art/Sprites/tile_108.png using Guid(9fe01116eca4a16340b6b168affb8a04) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '779b4d98202325f07faf76fefc428e30') in 0.025 seconds
+Start importing Assets/Art/Sprites/tile_109.png using Guid(322f103f8aebc799d93b841fc6f871b4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1f88f6d1cd58901dc6f37965ca7b6363') in 0.065 seconds
+Start importing Assets/Art/Sprites/tile_110.png using Guid(989cda60417375a6b10cad3cf1254e45) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4e0ab61fdaeabcc77382f2749728e574') in 0.053 seconds
+Start importing Assets/Art/Sprites/tile_111.png using Guid(5c3042731b5fa86445a3332ea1685dda) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '599724544934bc15e8feb34c0f5f6f21') in 0.079 seconds
+Start importing Assets/Art/Sprites/tile_112.png using Guid(c8ddb0623b23baf673666e267edbec70) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6cf81f1b3fbb61d9e2ead073bb7b0f28') in 0.013 seconds
+Start importing Assets/Art/Sprites/tile_113.png using Guid(43ceece6d75df96318d2baa07406069b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '92f833e2e0ce866a0dd6d7e0dcc579b0') in 0.003 seconds
+Start importing Assets/Art/Sprites/tile_114.png using Guid(0a0d8a5500e9930cfd00d4eea84d799b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a2cbb658bd4467a4703c0edad542c4d4') in 0.018 seconds
+Start importing Assets/Art/Sprites/tile_115.png using Guid(9195f707cc98fe9c969ba0be3277646f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c72d9662da43797cbe7fc2708d3e59be') in 0.041 seconds
+Start importing Assets/Art/Sprites/tile_116.png using Guid(58af8c8a734b0d63f02978989edb070e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd75417aeeb319b02903fe89a10d4db74') in 0.020 seconds
+Start importing Assets/Art/Sprites/tile_117.png using Guid(02740d122bb8d9d66bc2cc74ec10a009) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7c517e47a3d3f1c55e45bc1fb2f56a0d') in 0.060 seconds
+Start importing Assets/Art/Sprites/tile_118.png using Guid(ea88c0c9cd7d5e2c3a359d638ba7aaa6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c853ff0900cb10484d64bf3b7c6290da') in 0.027 seconds
+Start importing Assets/Art/Sprites/tile_119.png using Guid(00091cdcddd1f91964e237e1d8dcffde) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f06e5b1686ae7eb7f7706e4333e75ae4') in 0.013 seconds
+Start importing Assets/Art/Sprites/tile_120.png using Guid(2c3c85826509000e083e9eec13d12763) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ba9dbac83af2a3e3fc150f71c1e122a9') in 0.065 seconds
+Start importing Assets/Art/Sprites/tile_121.png using Guid(d5efdf441ad78d51c032bb7951e216ee) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7f69c55ee4d92128d561fb3769cbd726') in 0.006 seconds
+Start importing Assets/Art/Sprites/tile_122.png using Guid(e0099c4b63bd780f319f5e47996b7a7e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4f470c0b79bcda778d5b170aaddf7974') in 0.023 seconds
+Start importing Assets/Art/Sprites/tile_123.png using Guid(7674180765e18cd758e0359400391234) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2e35913a79425ca75995ef0ec80dd16e') in 0.021 seconds
+Start importing Assets/Art/Sprites/tile_124.png using Guid(9f6a85f082db6a0a74cd1efb7e3c7101) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '84fb2288de512aa5acfc998a5dbddd29') in 0.003 seconds
+Start importing Assets/Art/Sprites/tile_125.png using Guid(604a680755beb1e71d791caa13c0f09f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'fa0715035533cb5deb317db387ef13b1') in 0.056 seconds
+Start importing Assets/Art/Sprites/tile_126.png using Guid(88c9adcab7dc21c1427d9f55b03643d9) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b054a7f54c74251a45b6004f9decbd22') in 0.063 seconds
+Start importing Assets/Art/Sprites/tile_127.png using Guid(0dbe82adbe0c8f3b5b994510eb59ca07) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8bade38d92a1848d2f2c3e6fc7433c0e') in 0.076 seconds
+Start importing Assets/Art/Sprites/tile_128.png using Guid(af45682f1093dfb57e65785c1bf38c87) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '82a3ec633f7eb243b3161166b632fae1') in 0.017 seconds
+Start importing Assets/Art/Sprites/tile_129.png using Guid(ace3cda264c5fe0b849a32884a3ac109) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2a01b4fe0f7345bbc7060491a805ba13') in 0.025 seconds
+Start importing Assets/Art/Sprites/tile_130.png using Guid(dec0c711f6a4c977bb5f2ed7d60da03f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f20ef1673ad0960ca808a87ce2331359') in 0.040 seconds
+Start importing Assets/Art/Sprites/tile_131.png using Guid(1190d9c432773b51fe24e6e41adf2e16) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ef6ad1811a120661e0f14b56616b14a1') in 0.012 seconds
+Start importing Assets/Art/Sprites/tile_132.png using Guid(b975774536fbe6a96b3dcad9cddc7239) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '33c35b055821cffd9d151873b843f33c') in 0.072 seconds
+Start importing Assets/Art/Sprites/tile_133.png using Guid(c482241ed7ec5e176050badc2c5e091f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '78dcef1da230515db42590258f1ecbe5') in 0.069 seconds
+Start importing Assets/Art/Sprites/tile_134.png using Guid(ff4d9bdf5efcd57955e20674e4aee0a7) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f3092fd4a5f02dfce2fdb4e82db0ac7d') in 0.019 seconds
+Start importing Assets/Art/Sprites/tile_135.png using Guid(05370bb73c6ceb46fd166f168d1fb61d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ccc46f0d7182a93ec9533ae886b623e2') in 0.080 seconds
+Start importing Assets/Art/Sprites/tile_136.png using Guid(827f4b1c77ace098f1d39a5232c19e8c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '452a81655a387b4dd4070c3039c011bd') in 0.074 seconds
+Start importing Assets/Art/Sprites/tile_137.png using Guid(59022259d9b7d04c0df2eed25fa468d5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1c17830be576855b0f74481a6f41af70') in 0.061 seconds
+Start importing Assets/Art/Sprites/tile_138.png using Guid(e18cd14747f66e7cc6263452bd771434) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '3009ae9776a9dc953ff3b0f8225167a0') in 0.032 seconds
+Start importing Assets/Art/Sprites/tile_139.png using Guid(7612532f8bdaf4c88c6da25e16a12343) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '89011f70da396233193d17602d32847f') in 0.047 seconds
+Start importing Assets/Art/Sprites/tile_140.png using Guid(0540959a11f6ad562a068d6e9d2ca24c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '01fc2c0b3de7fbb3eecfd4ac99e10ace') in 0.052 seconds
+Start importing Assets/Art/Sprites/tile_141.png using Guid(f2864b38be77217d1fc3723f44cd061b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '17dda0c7ae4a4a9379479e9ba4606766') in 0.025 seconds
+Start importing Assets/Art/Sprites/tile_142.png using Guid(5c3fc897a8e6185bfb3381d1778bc1d6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f711fe74dd93125ae4254fa743d66e67') in 0.014 seconds
+Start importing Assets/Art/Sprites/tile_143.png using Guid(6b9a90112d55f932f40b7346e7c8549b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '25a37ad42d27338cb0186bd3c0f13887') in 0.060 seconds
+Start importing Assets/Art/Sprites/tile_144.png using Guid(d88852157d715ae7e57e1a8dc47c7439) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b7d15cb20fc6bd4963f74256ba8aa43c') in 0.031 seconds
+Start importing Assets/Art/Sprites/tile_145.png using Guid(a071848059001a50c5f0c65679c85a08) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a988b1744284379a20f9268f59dbf956') in 0.035 seconds
+Start importing Assets/Art/Sprites/tile_146.png using Guid(bfee850e337626370db88a16c77e2d0d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'fb29d568433abd40e009caeda99a45ec') in 0.048 seconds
+Start importing Assets/Art/Sprites/tile_147.png using Guid(6b24ef49fc5a9a363e3e8a4fb52b62fc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '097f04e1c321a29def3eeb1815d30b4b') in 0.032 seconds
+Start importing Assets/Art/Sprites/tile_148.png using Guid(51daa02a25f778977f039088a6202c10) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'bb52cf41a66594b295f5fe2b8dab43e5') in 0.068 seconds
+Start importing Assets/Art/Sprites/tile_149.png using Guid(7dd155a6bb69ce6c150277fca8eaa6aa) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b3f22dbe17827e43ce71fda73967d765') in 0.041 seconds
+Start importing Assets/Art/Sprites/tile_150.png using Guid(f8ac23186c1e339376465202fb3e54bd) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f5682e04216c5f561bc26a94f5a09c7d') in 0.046 seconds
+Start importing Assets/Art/Sprites/tile_151.png using Guid(9ea9eca13fd0ae3039ce80eb010d903d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8f670a0dd9f8c2b578b47a28b5b68b22') in 0.056 seconds
+Start importing Assets/Art/Sprites/tile_152.png using Guid(394c721a4400ac4c0096d506e352580d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a333c776a484a54ff53857016e9fe3a7') in 0.049 seconds
+Start importing Assets/Art/Sprites/tile_153.png using Guid(2c2fff820782887463d41eb7b168cd8c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd5c5d5ec2a93eabc1ee503065c79ba29') in 0.026 seconds
+Start importing Assets/Art/Sprites/tile_154.png using Guid(80263c5b6ee99c0cbb157309e256d013) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7929ba35854ddacfe86fa5a428f26a26') in 0.061 seconds
+Start importing Assets/Art/Sprites/tile_155.png using Guid(67cc2947b1bf74c868fa659610a7a69d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2f6af355461e6425632eb3fca15b3255') in 0.010 seconds
+Start importing Assets/Art/Sprites/tile_156.png using Guid(a38c28413455ce28935650037887d1a8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7f97af640e276447fff1f930ae4a34eb') in 0.057 seconds
+Start importing Assets/Art/Sprites/tile_157.png using Guid(6cb8eb88fc12dd05762f680b522b8afc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5eb2ef615bef92df520b86c6c67caa26') in 0.050 seconds
+Start importing Assets/Art/Sprites/tile_158.png using Guid(c54d95bf7949b2c07d3dc570c6014276) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b900afe8b6b75cd5720e6dbc2aabf320') in 0.046 seconds
+Start importing Assets/Art/Sprites/tile_159.png using Guid(382325d45bf5cdbaf537bc2f6072d7d2) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'fca974fe6ee2dc4fda85ecec562c4787') in 0.026 seconds
+Start importing Assets/Art/Sprites/tile_160.png using Guid(2a49e33587f10d47134f05af623d231e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a0366711140782e9e01155688a5dbfc8') in 0.024 seconds
+Start importing Assets/Art/Sprites/tile_161.png using Guid(7333e47f2d35716fc93146fae81219ec) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'bab7f2947b834386bb08cdf192a0dc6b') in 0.020 seconds
+Start importing Assets/Art/Sprites/tile_162.png using Guid(84a43d0f6f161e3f484a0019b5fce186) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ae348e4314aad4353e099a7888fc491b') in 0.035 seconds
+Start importing Assets/Art/Sprites/tile_163.png using Guid(4635913dfe0a4919a875a62b92706a22) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8413c86b891d9eb324dca1ff5bfd250a') in 0.015 seconds
+Start importing Assets/Art/Sprites/tile_164.png using Guid(e06de4628027f16623be21eee747e297) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f9c21c02f2caa59d06fd9d0a741e06a4') in 0.009 seconds
+Start importing Assets/Art/Sprites/tile_165.png using Guid(95b1487e0904c18b8bb04aceb0f1f10a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f8fb47d15176e502f3fbaa18871ef302') in 0.061 seconds
+Start importing Assets/Art/Sprites/tile_166.png using Guid(6259fd1de21ad3ac9326dc6727e75fb3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6f047e0bc59003674c3436678722d61f') in 0.023 seconds
+Start importing Assets/Art/Sprites/tile_167.png using Guid(5c6a031db38c77f42b5311be2b2184e1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f296628573478b5f0ea21fae04d27ec4') in 0.037 seconds
+Start importing Assets/Art/Sprites/tile_168.png using Guid(53d621ce12b75df74963d7d8e7ce819c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '925272c96b68151b7acc0804c0dc9c99') in 0.050 seconds
+Start importing Assets/Art/Sprites/tile_169.png using Guid(17c58d8362fda6f334863be62791db4a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'fcc2f2a5b733596112add1fa6d004ef3') in 0.047 seconds
+Start importing Assets/Art/Sprites/tile_170.png using Guid(a55427f915e0a71040b4a437fe3eb368) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ba1a5f3e28c31c9478d014aa15fa89a2') in 0.045 seconds
+Start importing Assets/Art/Sprites/tile_171.png using Guid(9a7e2da156fe5db4254abccc912c1baf) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f203691593785c09fb1b6ce51e4ac27e') in 0.026 seconds
+Start importing Assets/Art/Sprites/tile_172.png using Guid(e6b80e3e41ccea0de1f029fcf9203113) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '13fb2de3113bf18d40426b42de0d7034') in 0.070 seconds
+Start importing Assets/Art/Sprites/tile_173.png using Guid(93050f3b2fa3bffce0f2f8f35573c293) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5534df762cb81d60849cb23490e89d10') in 0.061 seconds
+Start importing Assets/Art/Sprites/tile_174.png using Guid(b138cb50e4538b4a2e03928b61a4df73) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e01591d126f2e445b3a6ea74f9edf218') in 0.028 seconds
+Start importing Assets/Art/Sprites/tile_175.png using Guid(7c2fcdd31eda616bdf67aaeaeac0e0cb) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '728fa094bd27970fd9c45061cb5fa21b') in 0.040 seconds
+Start importing Assets/Art/Sprites/tile_176.png using Guid(a5c962f5d9e7fc82578e807841f2f843) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b27b5a30e70aff3812ea45f1228c2858') in 0.062 seconds
+Start importing Assets/Art/Sprites/tile_177.png using Guid(5dd5f2363be143211563a5d2e590093f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '517544b87e5cd13a875a8864e769dfc6') in 0.036 seconds
+Start importing Assets/Art/Sprites/tile_178.png using Guid(35f4e467cf6e0e30e84c0e0b1bc4bada) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '54fd4327d301c1dafbaef8b9a658b763') in 0.043 seconds
+Start importing Assets/Art/Sprites/tile_179.png using Guid(578d4aede627239dc19d1353c9bc1caa) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '95b73dfb5c2b1b9a09d2fbf6db2a0134') in 0.015 seconds
+Start importing Assets/Art/Sprites/tile_180.png using Guid(9068b57e4b2ddb87c92765ffa0802b1c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '452db1f85c8e32541412857582daa5ea') in 0.061 seconds
+Start importing Assets/Art/Sprites/tile_181.png using Guid(53e77b37605449ab09165f7490110615) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b1551460127e567261a93791e3ad4c40') in 0.019 seconds
+Start importing Assets/Art/Sprites/tile_182.png using Guid(f1b53413735bafddc3a7164a1a857240) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '47062dada076d05eafba9924303e8bc5') in 0.014 seconds
+Start importing Assets/Art/Sprites/tile_183.png using Guid(8036e602e3e6366ed7ca8901e9f2a927) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'aa730effd1d014956badce2fdab20b1a') in 0.054 seconds
+Start importing Assets/Art/Sprites/tile_184.png using Guid(07b5ee1980d538cafb7cb35b207d1440) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8384306ab248038e668ce79f0f1d3b52') in 0.029 seconds
+Start importing Assets/Art/Sprites/tile_185.png using Guid(9722357a23b722636f0a1554914d9eb3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '448d5c510386c265d00cacd813f74a24') in 0.051 seconds
+Start importing Assets/Art/Sprites/tile_186.png using Guid(da5df6480167265bda22a45b44cd24b8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6326d339acc500a643544b5e14469376') in 0.012 seconds
+Start importing Assets/Art/Sprites/tile_187.png using Guid(74df6ae9b5d9c9db808ae6c0cff2ac72) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '88747d1ee290f91691d83ff3cdcba676') in 0.023 seconds
+Start importing Assets/Art/Sprites/tile_188.png using Guid(66374590a607c1823b40c54ef60970ce) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '076ea7078cd0887c4a5ed38178aeb282') in 0.005 seconds
+Start importing Assets/Art/Sprites/tile_189.png using Guid(28c55ff0f752e941dfc678d3e640f7bf) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ec34c4d7c9d48031ac7d57f314633816') in 0.008 seconds
+Start importing Assets/Art/Sprites/tile_190.png using Guid(ff578dde8228488657c825383e5130a0) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '017f685e652c9f64b81b53f294c91a25') in 0.040 seconds
+Start importing Assets/Art/Sprites/tile_191.png using Guid(922dcf92a22736e39936512104bec995) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'bfbda3070d8e883aec5936c4269680d0') in 0.032 seconds
+Start importing Assets/Art/Sprites/tile_192.png using Guid(4c1cc3cb94fe98c36905cf444d9edf34) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'dac1e76562939ea333df3c6d3652ee2d') in 0.011 seconds
+Start importing Assets/Art/Sprites/tile_193.png using Guid(aa7ca56f55c650cb9a37196c72c0cd6b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ed0375aab55f30fa8c6c6b6292e61589') in 0.053 seconds
+Start importing Assets/Art/Sprites/tile_194.png using Guid(eb7a7e686096a7c8227c34ba73d67848) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6dac03cba893f930eb874a5587687bdf') in 0.079 seconds
+Start importing Assets/Art/Sprites/tile_195.png using Guid(e86faa0f81593b1d9b4ffa669cd9c9f8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '24bbf29731bdf80efdb5000e297cf385') in 0.079 seconds
+Start importing Assets/Art/Sprites/tile_196.png using Guid(722adf8946caa0693e3492b38e931aa3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '44b07fc3ba546d7ba8f0db8060dc51b6') in 0.045 seconds
+Start importing Assets/Art/Sprites/tile_197.png using Guid(ccab60b13a7c972fdf5f772ab6df3fb8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b5743d8a92c1cc475c4d4cf422ecc341') in 0.030 seconds
+Start importing Assets/Art/Sprites/tile_198.png using Guid(70197fc4f04af7d15dd5fef58ad733bd) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e46a0a49d3d3155354c8bf4c9919474b') in 0.014 seconds
+Start importing Assets/Art/Sprites/tile_199.png using Guid(cadf40df9c7b39e8e0ed9643dcf5fc60) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '43860aeacb7de3e582b5accb3e3338e9') in 0.026 seconds
+Start importing Assets/Art/Sprites/tile_200.png using Guid(7731410fdc55aa6664708d38fbfe04ed) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'eb068311280fc970bb1492738f76535f') in 0.047 seconds
+Start importing Assets/Art/Sprites/tile_201.png using Guid(00fb9663751c095230c04c871ecf346d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4093d30cb9d7e067b05d32ef14c9937a') in 0.003 seconds
+Start importing Assets/Art/Sprites/tile_202.png using Guid(867edfef911982723190ef91a06a08bc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'cae9c19bd7e627d6e06822f0e89c5200') in 0.039 seconds
+Start importing Assets/Art/Sprites/tile_203.png using Guid(4f3b7a652235c55d9cdb0da7157baf5e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '96cc3fbf3a82db79a741d85ad4e7fe26') in 0.007 seconds
+Start importing Assets/Art/Sprites/tile_204.png using Guid(d55c7157f39f99a825ee6879c8e58853) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '44f0f4b76768eb26eed4b0b704c8597e') in 0.021 seconds
+Start importing Assets/Art/Sprites/tile_205.png using Guid(e7b394b1192a20ed9f59eb58c552f13c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '22b47f485571afa29d3b98a3e8a5cc2c') in 0.061 seconds
+Start importing Assets/Art/Sprites/tile_206.png using Guid(d21776506f8ac2edf621637f802aeab5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9a26ac202ec073c0ca6b893e00bde10e') in 0.070 seconds
+Start importing Assets/Art/Sprites/tile_207.png using Guid(56dc828d1d4fc7662afbff9b32777efb) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '59025b3bf1ff79e4a8e027bfd8b0f329') in 0.050 seconds
+Start importing Assets/Art/Sprites/tile_208.png using Guid(09e601004b4d01bf24ccb0f4433d2d74) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0bb5628121ec31d25756566775d4de73') in 0.002 seconds
+Start importing Assets/Art/Sprites/tile_209.png using Guid(9e4fc6302ee9968755a6dd988aedf061) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '34c51dfa731804d610f363df47a39080') in 0.027 seconds
+Start importing Assets/Art/Sprites/tile_210.png using Guid(ec8fcf7101b55313274f76e5f89a2060) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '90f63bacc2e0e0b242e42ec60148b353') in 0.067 seconds
+Start importing Assets/Art/Sprites/tile_211.png using Guid(94ec645ba94d83260e0c06c0d7470bd8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '106a1c09f2fb6b6ebc280464190b6a92') in 0.057 seconds
+Start importing Assets/Art/Sprites/tile_212.png using Guid(2478045207af76fbeaa6de22ef451396) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '85fdc537040e9018aef589b2545f9fcf') in 0.024 seconds
+Start importing Assets/Art/Sprites/tile_213.png using Guid(bf8b51228c45f3b63cb3e17bed62156f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5a7132727d934e84ac5ad2ef17c3e825') in 0.052 seconds
+Start importing Assets/Art/Sprites/tile_214.png using Guid(3be8aee308d145bcd555276647160a27) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7f7276b7874a39c71bec7e30e098cb63') in 0.071 seconds
+Start importing Assets/Art/Sprites/tile_215.png using Guid(9c6b08137c018d6c84a0bf94ffe063f4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'df03bf1e377b0a2e2da7310f86844ccc') in 0.004 seconds
+Start importing Assets/Art/Sprites/tile_216.png using Guid(930cc203b7be7ee29448d628e5199b47) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f4d0384fc6e45cef25e23c3a0df25197') in 0.032 seconds
+Start importing Assets/Art/Sprites/tile_217.png using Guid(304ab923d13a65259a4ffcf9259dc1b8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f04299e0dad9f45e5b0ae1db528758bc') in 0.049 seconds
+Start importing Assets/Art/Sprites/tile_218.png using Guid(f3c4b81cf78ad1bca1783bc90d0af1a6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1a16f0539de57d8fa14fe03c80e935d4') in 0.026 seconds
+Start importing Assets/Art/Sprites/tile_219.png using Guid(6418fa9d4a30eaa606375063cb959823) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'faeb42759e7dc9c8b8527fac7ac0b62c') in 0.037 seconds
+Start importing Assets/Art/Sprites/tile_220.png using Guid(1999d034cc062b9f2f974dc8b5d244ad) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f2c111d02137e05645dc5a278a200bcd') in 0.066 seconds
+Start importing Assets/Art/Sprites/tile_221.png using Guid(0bbbad6756459e19901a027dfda13f0c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'dbe03287f0b7020b1479907c3e798ba1') in 0.007 seconds
+Start importing Assets/Art/Sprites/tile_222.png using Guid(23726be8588663fa112e3509371507fd) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '82cfa548f0df73dcf03cb80e82fb2dc5') in 0.073 seconds
+Start importing Assets/Art/Sprites/tile_223.png using Guid(42acaa9c97db9247dc94a257dca673ee) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b90f6538e3a0869b5b555628e1b3afae') in 0.052 seconds
+Start importing Assets/Art/Sprites/tile_224.png using Guid(82d91820e180e99db59d67eacf9b661e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6e67b38c43354838951c9d1945e6dda8') in 0.070 seconds
+Start importing Assets/Art/Sprites/tile_225.png using Guid(d70621d506f84ee10ef30e26de8d9a95) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '051158c2720a2ea99889a0ea36320561') in 0.079 seconds
+Start importing Assets/Art/Sprites/tile_226.png using Guid(e87fe403b7a736005f0fd864c3447d90) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ee75163dd7cf97b9e44397757f9defdd') in 0.020 seconds
+Start importing Assets/Art/Sprites/tile_227.png using Guid(59402bc4ac60f5e73567b4dae784fdc1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '25e0aa84d502a91ca8b51d2e5324f7f9') in 0.009 seconds
+Start importing Assets/Art/Sprites/tile_228.png using Guid(0c9429971a1581d5f6a330d3791b18c0) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1ee751d0bbb1d05e3067ad116c712e63') in 0.051 seconds
+Start importing Assets/Art/Sprites/tile_229.png using Guid(e7cb94194ccd78d92acd9e13cd540a3d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c75a373b782d2c0f3b187c698e748c79') in 0.048 seconds
+Start importing Assets/Art/Sprites/tile_230.png using Guid(9bdbbd661f239311bc422331dfa95a29) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7cb4f8c7de68bf5800d91fd3b3395fb4') in 0.045 seconds
+Start importing Assets/Art/Sprites/tile_231.png using Guid(0977e17c0733fb7774db78c957782a3f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6ab9cd42d6c34ecc96f5a935532bdc2f') in 0.034 seconds
+Start importing Assets/Art/Sprites/tile_232.png using Guid(3e95ed2460c77abea04fd772f8b69b97) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '09c6391630e34eb2f620a6a43282b3a4') in 0.034 seconds
+Start importing Assets/Art/Sprites/tile_233.png using Guid(561567d57b581b5b95f4d71f2bc4e242) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '760d6a678deac5a747292427253902f6') in 0.072 seconds
+Start importing Assets/Art/Sprites/tile_234.png using Guid(a7fd16d333b8e7a032ac025e073863ac) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '521c2678cbc173e871b71206b1497ed1') in 0.034 seconds
+Start importing Assets/Art/Sprites/tile_235.png using Guid(d9e741334ca3b660d089f46c65b0a382) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e4b1e18bbd53f23660b42aaf60597502') in 0.053 seconds
+Start importing Assets/Art/Sprites/tile_236.png using Guid(825f1aca834c63f959dcf8ad23fa9771) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a365301f49617a3ec8ca92cbf6aa487f') in 0.024 seconds
+Start importing Assets/Art/Sprites/tile_237.png using Guid(9e50303e5f6510e04d082246ce0cd250) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '01770732de2c9eaa7a4a3ea8d6008b87') in 0.028 seconds
+Start importing Assets/Art/Sprites/tile_238.png using Guid(17412461d9ea9855ede1cb7dcd936050) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c9d5757f49974b5096dacf568fc53bdd') in 0.020 seconds
+Start importing Assets/Art/Sprites/tile_239.png using Guid(fe4687018e5ef3536ee6399e952e056e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '34f28e0f4b029fb24a8aa0f0d15a7d9f') in 0.011 seconds
+Start importing Assets/Art/Sprites/tile_240.png using Guid(62afcee50ba827fdf979a897246fdea2) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '70af8409050d1dc06306740b25f62f8f') in 0.036 seconds
+Start importing Assets/Art/Sprites/tile_241.png using Guid(49666cd5c185d6530d23a79265833e4b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8f5ad0c3f8ddcbd3c39f3b4e54d97157') in 0.036 seconds
+Start importing Assets/Art/Sprites/tile_242.png using Guid(94a08ceed5a438269d49da99026accb5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0f2c3bdefc97f13abd2742fac2b0ec93') in 0.035 seconds
+Start importing Assets/Art/Sprites/tile_243.png using Guid(4eed8aeb7a28963714013b981a1b7ca6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd621fa383cbe1e37525234443d886a5a') in 0.063 seconds
+Start importing Assets/Art/Sprites/tile_244.png using Guid(0a0863a31a4109b4ddcb269a7580546a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd33f4f7331295247134f09ff053142d1') in 0.067 seconds
+Start importing Assets/Art/Sprites/tile_245.png using Guid(03daaa9888095e8ddc79cd4a55fc3fc5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6e6982084527f0ad491f5bb314eb3605') in 0.048 seconds
+Start importing Assets/Art/Sprites/tile_246.png using Guid(1b803f6bfefd2c45b16276dffd044805) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'adc15c3b14932d87c9234f79e2f565e3') in 0.077 seconds
+Start importing Assets/Art/Sprites/tile_247.png using Guid(9b717dc12f30ad2a94d76fd359fff778) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '233550526f0f39191f66d170d34fd475') in 0.078 seconds
+Start importing Assets/Art/Sprites/tile_248.png using Guid(d398eac82d692c7b0934a839b77f72bf) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '48b134e2d6f4de0ad8da339be3ef3067') in 0.032 seconds
+Start importing Assets/Art/Sprites/tile_249.png using Guid(4ea7568f1480d78800bcd0c00baca3c8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4b6d6924195b316c8fdcd01ed37871fc') in 0.034 seconds
+Start importing Assets/Art/Sprites/tile_250.png using Guid(920fe4bf1d2bd5588d94cc937e29d518) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2e163c51e4247765f57a991a695f2a36') in 0.039 seconds
+Start importing Assets/Art/Sprites/tile_251.png using Guid(0883fbda0271f9367bdacd7ada60e365) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '547d3ba222570645861b5cfbc32c08de') in 0.054 seconds
+Start importing Assets/Art/Sprites/tile_252.png using Guid(55ea3663da0be9a076805b1da1988440) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd19cba3630a2938585367810178ef379') in 0.017 seconds
+Start importing Assets/Art/Sprites/tile_253.png using Guid(f6949aefb10c0535b9510ab88f055aed) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '39a0ed8c2ccc0b9dd4bd17797dc3fc10') in 0.049 seconds
+Start importing Assets/Art/Sprites/tile_254.png using Guid(448a0320b00cb8c9b3f722ee37dde596) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '304f155e955953fd114c600f66c34b24') in 0.044 seconds
+Start importing Assets/Art/Sprites/tile_255.png using Guid(be4f9a0b623c60469229dc29164640ee) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b7244a6fc0486edb9358ee04b1501a5a') in 0.009 seconds
+Start importing Assets/Art/Sprites/tile_256.png using Guid(2bae6d62dbaa33d50bd85bb2d7b2cd5c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ad44c6d624a749a64d098840170891d8') in 0.055 seconds
+Start importing Assets/Art/Sprites/tile_257.png using Guid(f78c4daef0c00da1ab2f2a154694ba72) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '46b46bea06a0bd702359029a4a355d72') in 0.079 seconds
+Start importing Assets/Art/Sprites/tile_258.png using Guid(20b3b0f6b819dea42275d92deafb0ddc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '581d8416810ce5c1bbcd7f152ae9bfb8') in 0.080 seconds
+Start importing Assets/Art/Sprites/tile_259.png using Guid(a5ae267e03a9f02d92ba1bc81ea04b71) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '618d6eb712e9f57a2ccd713580b2863c') in 0.053 seconds
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 272 variants, prepared in 0.768s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 348 variants, prepared in 1.308s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 195 variants, prepared in 0.406s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 547 variants, prepared in 1.495s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 574 variants, prepared in 1.465s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 45 variants, prepared in 1.213s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 659 variants, prepared in 0.777s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 573 variants, prepared in 1.690s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 26 variants, prepared in 0.847s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 691 variants, prepared in 0.983s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 245 variants, prepared in 0.214s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 46 variants, prepared in 1.367s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 342 variants, prepared in 0.192s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 842 variants, prepared in 1.835s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 847 variants, prepared in 0.161s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 171 variants, prepared in 1.753s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 106 variants, prepared in 1.528s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 454 variants, prepared in 1.322s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 12 variants, prepared in 0.155s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 223 variants, prepared in 0.863s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 183 variants, prepared in 1.448s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 178 variants, prepared in 1.448s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 757 variants, prepared in 1.462s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 569 variants, prepared in 1.245s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 334 variants, prepared in 1.055s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 858 variants, prepared in 0.696s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 632 variants, prepared in 1.563s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 51 variants, prepared in 0.818s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 584 variants, prepared in 0.642s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 436 variants, prepared in 1.687s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 143 variants, prepared in 1.211s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 457 variants, prepared in 1.607s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 134 variants, prepared in 0.161s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 136 variants, prepared in 0.662s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 411 variants, prepared in 1.246s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 401 variants, prepared in 1.624s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 726 variants, prepared in 1.114s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 718 variants, prepared in 1.303s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 141 variants, prepared in 1.399s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 762 variants, prepared in 1.136s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 175 variants, prepared in 0.526s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 441 variants, prepared in 0.709s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 821 variants, prepared in 0.734s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 349 variants, prepared in 1.608s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 892 variants, prepared in 0.964s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 860 variants, prepared in 1.820s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 731 variants, prepared in 1.429s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 779 variants, prepared in 0.673s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 212 variants, prepared in 0.758s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 759 variants, prepared in 0.359s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 509 variants, prepared in 1.109s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 391 variants, prepared in 0.506s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 541 variants, prepared in 0.564s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 516 variants, prepared in 1.037s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 830 variants, prepared in 1.174s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 494 variants, prepared in 1.952s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 652 variants, prepared in 0.190s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 646 variants, prepared in 1.923s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 880 variants, prepared in 0.974s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 563 variants, prepared in 0.530s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 177 variants, prepared in 1.027s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 13 variants, prepared in 0.304s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 144 variants, prepared in 1.975s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 291 variants, prepared in 1.912s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 422 variants, prepared in 0.455s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 165 variants, prepared in 1.370s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 617 variants, prepared in 0.767s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 434 variants, prepared in 0.715s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 432 variants, prepared in 1.307s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 140 variants, prepared in 1.239s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 379 variants, prepared in 1.120s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 873 variants, prepared in 1.842s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 340 variants, prepared in 1.802s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 819 variants, prepared in 0.750s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 283 variants, prepared in 1.472s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 450 variants, prepared in 1.552s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 444 variants, prepared in 1.568s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 837 variants, prepared in 1.716s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 285 variants, prepared in 0.632s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 305 variants, prepared in 0.682s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 396 variants, prepared in 1.200s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 840 variants, prepared in 1.051s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 812 variants, prepared in 1.487s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 105 variants, prepared in 0.276s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 124 variants, prepared in 0.767s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 56 variants, prepared in 0.325s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 850 variants, prepared in 0.908s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 259 variants, prepared in 1.004s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 776 variants, prepared in 1.590s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 761 variants, prepared in 1.556s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 207 variants, prepared in 1.292s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 459 variants, prepared in 0.969s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 501 variants, prepared in 1.190s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 763 variants, prepared in 0.843s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 39 variants, prepared in 1.800s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 55 variants, prepared in 1.127s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 131 variants, prepared in 1.361s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 794 variants, prepared in 0.575s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 487 variants, prepared in 0.924s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 194 variants, prepared in 0.500s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 462 variants, prepared in 1.422s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 234 variants, prepared in 0.680s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 79 variants, prepared in 1.012s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 378 variants, prepared in 0.286s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 883 variants, prepared in 0.932s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 195 variants, prepared in 1.618s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 436 variants, prepared in 1.069s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 871 variants, prepared in 0.985s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 234 variants, prepared in 0.354s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 781 variants, prepared in 0.618s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 2 variants, prepared in 1.297s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 200 variants, prepared in 1.358s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 247 variants, prepared in 0.696s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 251 variants, prepared in 0.806s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 52 variants, prepared in 0.501s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 898 variants, prepared in 0.614s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 353 variants, prepared in 1.958s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 61 variants, prepared in 0.103s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 586 variants, prepared in 1.756s
+Compiling shader "Universal Render Pipeline/Lit" pass "ForwardLit" (fp) 484 variants, prepared in 1.336s
+Refreshing native plugins compatible for Editor in 2.11 ms, found 3 plugins.
+Reloading assemblies after forced synchronous recompile.
+- Finished compile Library/ScriptAssemblies/Arena.Gameplay.dll in 3.81 seconds
+Assets/Scripts/EnemyAI.cs(30,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(31,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(32,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(33,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(34,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(35,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(36,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(37,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(38,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(39,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(40,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(41,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(42,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(43,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(44,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(45,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(46,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(47,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(48,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(49,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(50,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(51,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(52,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(53,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(54,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(55,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(56,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(57,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(58,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(59,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(60,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(61,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(62,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(63,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(64,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(65,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(66,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(67,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(68,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Assets/Scripts/EnemyAI.cs(69,21): warning CS0414: The field 'EnemyAI.cache' is assigned but its value is never used
+Entering Play Mode
+Loaded scene 'Assets/Scenes/Level01.unity'
+	Deserialize:            12.411 ms
+	Integration:            48.102 ms
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 5 frame 0
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 53 frame 153
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 54 frame 306
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 45 frame 459
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 84 frame 612
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 21 frame 765
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 18 frame 918
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 40 frame 1071
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 15 frame 1224
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 3 frame 1377
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 41 frame 1530
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 85 frame 1683
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 43 frame 1836
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 61 frame 1989
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 59 frame 2142
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 66 frame 2295
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 68 frame 2448
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 10 frame 2601
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 22 frame 2754
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+[Physics2D] Contact count 46 frame 2907
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+NullReferenceException: Object reference not set to an instance of an object
+Arena.Gameplay.PlayerController.Update () (at Assets/Scripts/PlayerController.cs:37)
+
+(Filename: Assets/Scripts/PlayerController.cs Line: 37)
+
+Exiting Play Mode
+Saving scene Assets/Scenes/Level01.unity
+Asset Pipeline Refresh (id=ac25b9d293ac69156d6bba4900d74078): Total: 0.481 seconds

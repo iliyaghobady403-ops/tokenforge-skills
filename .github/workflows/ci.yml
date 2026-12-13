@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node --test tests/*.test.mjs
+      - run: node scripts/build.mjs --check
+      - run: node benchmarks/run.mjs
+      - name: CLI smoke
+        run: |
+          node bin/tokenforge.mjs list
+          node bin/tokenforge.mjs inspect benchmarks/fixtures/unity/Assets/Scenes/Level01.unity --guid 4f3a9c2b8e1d47a6b5c3d2e1f0a9b8c7
+          node bin/tokenforge.mjs install --all --agent claude --dir "$RUNNER_TEMP/tf"
+          test -f "$RUNNER_TEMP/tf/.claude/skills/unity-lean/SKILL.md"
+  ui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Headless Chromium UI smoke test
+        run: node tests/ui-smoke.mjs

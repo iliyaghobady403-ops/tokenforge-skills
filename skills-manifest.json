@@ -1,0 +1,263 @@
+{
+  "name": "tokenforge-skills",
+  "tagline": "Less context. More code.",
+  "version": "1.0.0",
+  "repository": "https://github.com/iliyaghobady403-ops/tokenforge-skills",
+  "creator": {
+    "telegram": "@qyyur",
+    "url": "https://t.me/qyyur"
+  },
+  "install": {
+    "skills_cli": "npx skills add iliyaghobady403-ops/tokenforge-skills",
+    "script": "curl -fsSL https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/install.sh | sh"
+  },
+  "categories": [
+    "Core",
+    "Debugging",
+    "Game Dev",
+    "Data/DevOps"
+  ],
+  "count": 15,
+  "skills": [
+    {
+      "name": "architecture-slicer",
+      "category": "Core",
+      "description": "Explain or change system architecture using interface-level slices (types, signatures, module edges) instead of implementations. Use for design questions, cross-module features, onboarding, or planning large refactors.",
+      "tokens": 561,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/architecture-slicer/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/architecture-slicer/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/architecture-slicer/SKILL.md"
+    },
+    {
+      "name": "context-checkpoint",
+      "category": "Core",
+      "description": "Compress a long session into a dense checkpoint so work can continue after /compact, /clear, or a new chat. Use when the context window passes ~60%, before switching tasks, or before handing off to another agent.",
+      "tokens": 541,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/context-checkpoint/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/context-checkpoint/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/context-checkpoint/SKILL.md"
+    },
+    {
+      "name": "context-router",
+      "category": "Core",
+      "description": "Decide what to load before reading anything. Use at the start of every task, or when the context window passes 50% full, to route the request to the smallest useful slice of code, logs, and docs.",
+      "tokens": 626,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/context-router/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/context-router/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/context-router/SKILL.md"
+    },
+    {
+      "name": "delta-coding",
+      "category": "Core",
+      "description": "Write changes as minimal, targeted edits and diffs instead of rewriting whole files. Use for any code modification, especially in files over 100 lines or when output tokens are expensive.",
+      "tokens": 504,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/delta-coding/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/delta-coding/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/delta-coding/SKILL.md"
+    },
+    {
+      "name": "docs-on-demand",
+      "category": "Core",
+      "description": "Fetch only the documentation section needed for an API, library, or framework version instead of pasting whole docs or guessing. Use when using an unfamiliar API, upgrading versions, or when the model's knowledge may be outdated.",
+      "tokens": 567,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/docs-on-demand/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/docs-on-demand/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/docs-on-demand/SKILL.md"
+    },
+    {
+      "name": "repo-navigator",
+      "category": "Core",
+      "description": "Map an unfamiliar repository in under 1k tokens. Use when you need to find where a feature lives, understand project layout, or locate entry points without dumping files or recursive listings.",
+      "tokens": 592,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/repo-navigator/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/repo-navigator/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/repo-navigator/SKILL.md"
+    },
+    {
+      "name": "review-delta",
+      "category": "Core",
+      "description": "Review pull requests and AI-generated changes from the diff, changed-symbol outlines, and risk hot spots instead of reading every file in full. Use for code review, PR summaries, or auditing agent-written patches.",
+      "tokens": 574,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/review-delta/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/review-delta/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/review-delta/SKILL.md"
+    },
+    {
+      "name": "debug-surgeon",
+      "category": "Debugging",
+      "description": "Hypothesis-driven debugging that reads only the code on the failing path. Use when a bug, crash, exception, or wrong output is reported and you need a root cause without exploring the whole codebase.",
+      "tokens": 522,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/debug-surgeon/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/debug-surgeon/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/debug-surgeon/SKILL.md"
+    },
+    {
+      "name": "log-distiller",
+      "category": "Debugging",
+      "description": "Shrink large logs (CI, build, test, Unity Editor.log, Unreal UBT, server logs) to the unique error lines, first stack frames, and final summary. Use whenever a log or command output exceeds 100 lines.",
+      "tokens": 620,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/log-distiller/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/log-distiller/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/log-distiller/SKILL.md"
+    },
+    {
+      "name": "test-targeter",
+      "category": "Debugging",
+      "description": "Run only the tests affected by a change and read only failing assertions. Use after any code edit, when a test suite is slow or noisy, or when CI reports failures.",
+      "tokens": 518,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/test-targeter/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/test-targeter/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/test-targeter/SKILL.md"
+    },
+    {
+      "name": "godot-lean",
+      "category": "Game Dev",
+      "description": "Low-token Godot 4 workflow: extract node trees, scripts, and signal connections from .tscn files and make targeted GDScript edits. Use for Godot signal, node path, scene, or GDScript bugs and refactors.",
+      "tokens": 672,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/godot-lean/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/godot-lean/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/godot-lean/SKILL.md"
+    },
+    {
+      "name": "unity-lean",
+      "category": "Game Dev",
+      "description": "Low-token Unity workflow: read C# by symbol, map assemblies from .asmdef, and slice .unity/.prefab YAML by GameObject or script GUID instead of dumping megabyte scene files. Use for any Unity bug, feature, or refactor.",
+      "tokens": 741,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/unity-lean/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/unity-lean/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/unity-lean/SKILL.md"
+    },
+    {
+      "name": "unreal-lean",
+      "category": "Game Dev",
+      "description": "Low-token Unreal Engine workflow: navigate C++ by headers and UCLASS/UFUNCTION metadata, read module deps from .Build.cs, and filter UBT/linker output, without Intermediate/, Saved/, or full build logs. Use for Unreal C++ compile, link, Blueprint-exposure, or gameplay issues.",
+      "tokens": 710,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/unreal-lean/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/unreal-lean/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/unreal-lean/SKILL.md"
+    },
+    {
+      "name": "devops-delta",
+      "category": "Data/DevOps",
+      "description": "Fix CI/CD pipelines, Dockerfiles, Kubernetes manifests, and Terraform with failing-step logs and minimal config deltas. Use when a GitHub Actions/GitLab CI job fails, a container build breaks, or infra config needs a targeted change.",
+      "tokens": 603,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/devops-delta/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/devops-delta/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/devops-delta/SKILL.md"
+    },
+    {
+      "name": "sql-surgeon",
+      "category": "Data/DevOps",
+      "description": "Work with databases by loading only the tables, columns, indexes, and plans a query touches. Use for writing or fixing SQL, migrations, slow queries, or ORM issues on large schemas (PostgreSQL, MySQL, SQLite).",
+      "tokens": 564,
+      "agents": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "windsurf"
+      ],
+      "version": "1.0.0",
+      "path": "skills/sql-surgeon/SKILL.md",
+      "permalink": "https://github.com/iliyaghobady403-ops/tokenforge-skills/blob/main/skills/sql-surgeon/SKILL.md",
+      "raw": "https://raw.githubusercontent.com/iliyaghobady403-ops/tokenforge-skills/main/skills/sql-surgeon/SKILL.md"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+[gd_scene load_steps=24 format=3 uid="uid://b72d46f0f182c"]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_pl"]
+[ext_resource type="Texture2D" uid="uid://c4f6169e1aeba" path="res://art/knight.png" id="2_tx"]
+
+[sub_resource type="Animation" id="Animation_4e9a2"]
+loop_mode = 0.561
+tracks/1/type = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+step = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+step = NodePath("Sprite2D:frame")
+length = 1.541
+tracks/5/type = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+
+[sub_resource type="Animation" id="Animation_49de6"]
+step = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/1/keys = 0.641
+tracks/2/path = 1.163
+tracks/3/path = 0.617
+step = 1.898
+loop_mode = 0.699
+
+[sub_resource type="Animation" id="Animation_79685"]
+tracks/0/type = 1.063
+tracks/1/keys = "value"
+tracks/2/path = 0.686
+loop_mode = "value"
+step = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/5/keys = NodePath("Sprite2D:frame")
+
+[sub_resource type="Animation" id="Animation_3947a"]
+tracks/0/path = 1.818
+step = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+resource_name = NodePath("Sprite2D:frame")
+tracks/3/path = 0.237
+length = "value"
+tracks/5/type = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+
+[sub_resource type="Animation" id="Animation_e24d2"]
+tracks/0/keys = 0.504
+resource_name = NodePath("Sprite2D:frame")
+tracks/2/keys = NodePath("Sprite2D:frame")
+loop_mode = NodePath("Sprite2D:frame")
+resource_name = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/5/keys = "value"
+
+[sub_resource type="Animation" id="Animation_18633"]
+resource_name = NodePath("Sprite2D:frame")
+resource_name = NodePath("Sprite2D:frame")
+resource_name = "value"
+step = 0.421
+tracks/4/type = 0.187
+tracks/5/keys = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+
+[sub_resource type="Animation" id="Animation_801ed"]
+tracks/0/path = 1.071
+tracks/1/keys = 1.619
+resource_name = 0.080
+loop_mode = "value"
+tracks/4/keys = "value"
+loop_mode = NodePath("Sprite2D:frame")
+
+[sub_resource type="Animation" id="Animation_209a8"]
+resource_name = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+step = "value"
+tracks/2/keys = NodePath("Sprite2D:frame")
+resource_name = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/4/path = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+resource_name = "value"
+
+[sub_resource type="Animation" id="Animation_a900b"]
+tracks/0/keys = "value"
+resource_name = "value"
+tracks/2/path = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/3/keys = 1.650
+tracks/4/keys = 1.624
+step = NodePath("Sprite2D:frame")
+
+[sub_resource type="Animation" id="Animation_58580"]
+step = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+length = "value"
+tracks/2/path = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+loop_mode = "value"
+resource_name = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+resource_name = 0.314
+
+[sub_resource type="Animation" id="Animation_95f62"]
+loop_mode = 0.794
+step = NodePath("Sprite2D:frame")
+loop_mode = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/3/path = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/4/path = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+length = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+
+[sub_resource type="Animation" id="Animation_80fef"]
+loop_mode = "value"
+step = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+loop_mode = "value"
+loop_mode = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/4/type = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+resource_name = "value"
+
+[sub_resource type="Animation" id="Animation_16eca"]
+length = "value"
+loop_mode = 0.483
+resource_name = 1.470
+tracks/3/path = 0.185
+step = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/5/keys = NodePath("Sprite2D:frame")
+
+[sub_resource type="Animation" id="Animation_a0477"]
+tracks/0/type = 1.412
+tracks/1/path = NodePath("Sprite2D:frame")
+resource_name = "value"
+length = 0.284
+tracks/4/keys = 0.037
+tracks/5/keys = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+
+[sub_resource type="Animation" id="Animation_76fef"]
+tracks/0/path = "value"
+step = "value"
+resource_name = "value"
+resource_name = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+resource_name = "value"
+tracks/5/keys = NodePath("Sprite2D:frame")
+
+[sub_resource type="Animation" id="Animation_ebc79"]
+tracks/0/type = NodePath("Sprite2D:frame")
+length = NodePath("Sprite2D:frame")
+length = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/3/path = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+step = "value"
+tracks/5/path = "value"
+
+[sub_resource type="Animation" id="Animation_f88f6"]
+tracks/0/path = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/2/type = "value"
+tracks/3/path = 1.549
+tracks/4/keys = 0.397
+tracks/5/type = 0.769
+
+[sub_resource type="Animation" id="Animation_ca7b6"]
+length = "value"
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/2/type = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/3/type = "value"
+loop_mode = 0.220
+length = 0.913
+
+[sub_resource type="RectangleShape2D" id="Shape_hit"]
+size = Vector2(14, 22)
+
+[node name="Player" type="CharacterBody2D" groups=["player"]]
+collision_mask = 3
+script = ExtResource("1_pl")
+speed = 180.0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_tx")
+hframes = 8
+vframes = 6
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {"": SubResource("AnimationLibrary_main")}
+
+[node name="Hurtbox" type="Area2D" parent="."]
+collision_layer = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox"]
+shape = SubResource("Shape_hit")
+
+[node name="InvulnTimer" type="Timer" parent="."]
+wait_time = 0.8
+one_shot = true
+
+[connection signal="area_entered" from="Hurtbox" to="." method="_on_hurtbox_area_entered"]
+[connection signal="timeout" from="InvulnTimer" to="." method="_on_invuln_timer_timeout"]

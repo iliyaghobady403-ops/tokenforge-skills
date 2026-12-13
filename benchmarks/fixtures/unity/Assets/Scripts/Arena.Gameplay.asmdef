@@ -1,0 +1,10 @@
+{
+    "name": "Arena.Gameplay",
+    "rootNamespace": "Arena.Gameplay",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "autoReferenced": true
+}

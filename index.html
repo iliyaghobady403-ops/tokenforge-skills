@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>TokenForge Arena — token-efficient Agent Skills for Claude Code, Codex, Cursor &amp; Windsurf</title>
+<meta name="description" content="15 benchmark-driven, token-efficient Agent Skills (SKILL.md) for Claude Code, Codex, Cursor and Windsurf, including low-token Unity, Godot and Unreal workflows. Measured 84-99% context reduction.">
+<link rel="stylesheet" href="web/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309090b'/%3E%3Cpath d='M9 9h14v4h-5v10h-4V13H9z' fill='%2310b981'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span class="logo">T</span><b>TokenForge</b><span class="muted">Arena</span></a>
+  <nav><a href="#arena">Arena</a><a href="#skills">Skills</a><a href="#bundle">Bundle</a><a href="#bench">Benchmarks</a><a class="gh" href="https://github.com/iliyaghobady403-ops/tokenforge-skills">GitHub</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Agent Skills · Claude Code · Codex · Cursor · Windsurf</p>
+      <h1>Less context. <span class="acc">More code.</span></h1>
+      <p class="lede">15 concise <code>SKILL.md</code> protocols that make coding agents read slices instead of dumps — including low-token <b>Unity</b>, <b>Godot</b> and <b>Unreal</b> workflows. Every number on this page is measured on bundled fixtures.</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section id="arena" class="card">
+    <div class="sec-head"><h2>Context-Efficiency Arena</h2><p class="muted">Same task, two prompts. Edit either side — counters update live.</p></div>
+    <div class="chips" id="presets" role="tablist"></div>
+    <p class="task" id="task"></p>
+    <div class="duel">
+      <div class="pane"><div class="pane-head"><span>Standard agent prompt</span><b id="stdTok" class="tok bad">0</b></div><textarea id="stdText" spellcheck="false" aria-label="Standard agent prompt"></textarea></div>
+      <div class="pane"><div class="pane-head"><span>TokenForge skill prompt <i id="usedSkills" class="muted"></i></span><b id="tfTok" class="tok good">0</b></div><textarea id="tfText" spellcheck="false" aria-label="TokenForge prompt"></textarea></div>
+    </div>
+    <div class="meter"><div id="meterBar"></div><span id="meterLabel"></span></div>
+    <div class="cost">
+      <div class="cost-head"><h3>Cost savings calculator</h3><label>runs / day <input id="runs" type="number" min="1" value="200"></label></div>
+      <table id="costTable"><thead><tr><th>Model</th><th>Input $ / 1M <small class="muted">(editable list price)</small></th><th>Standard / run</th><th>TokenForge / run</th><th>Saved / month</th></tr></thead><tbody></tbody></table>
+      <p class="fine">Input-token cost only, 30-day month. Prices are editable examples; check your provider's current pricing.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="card">
+    <div class="sec-head"><h2>Skill Explorer</h2><input id="search" type="search" placeholder="Search skills, e.g. unity, logs, sql…" aria-label="Search skills"></div>
+    <div class="chips" id="cats"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="bundle" class="card">
+    <div class="sec-head"><h2>Custom Bundle Installer</h2><p class="muted">Pick skills → copy one command or download a bundle.</p></div>
+    <div class="bundle">
+      <div class="picks" id="picks"></div>
+      <div class="out">
+        <label>Agent <select id="agent"><option value="claude">Claude Code</option><option value="codex">Codex</option><option value="cursor">Cursor</option><option value="windsurf">Windsurf</option></select></label>
+        <p class="muted" id="bundleInfo"></p>
+        <div class="cmd"><span>skills CLI</span><code id="cmdSkills"></code><button data-copy="cmdSkills">Copy</button></div>
+        <div class="cmd"><span>npx (this repo)</span><code id="cmdNpx"></code><button data-copy="cmdNpx">Copy</button></div>
+        <div class="cmd"><span>curl script</span><code id="cmdCurl"></code><button data-copy="cmdCurl">Copy</button></div>
+        <div class="row"><button class="primary" id="dlZip">Download .zip</button><button id="dlAgents">Download AGENTS.md</button><button id="selAll">Select all</button><button id="selNone">Clear</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bench" class="card">
+    <div class="sec-head"><h2>Reproducible benchmarks</h2><p class="muted"><code>node benchmarks/run.mjs</code> · fixtures in <code>benchmarks/fixtures</code></p></div>
+    <table id="benchTable"><thead><tr><th>Scenario</th><th>Skills</th><th>Standard</th><th>TokenForge</th><th>Reduction</th></tr></thead><tbody></tbody></table>
+  </section>
+</main>
+
+<dialog id="skillDlg">
+  <div class="dlg-head"><div><b id="dlgName"></b> <span id="dlgCat" class="badge"></span> <span id="dlgTok" class="muted"></span></div><div class="row"><a id="dlgLink" target="_blank" rel="noopener">GitHub</a><button id="dlgCopy" class="primary">Copy SKILL.md</button><button id="dlgClose" aria-label="Close">✕</button></div></div>
+  <pre id="dlgBody"></pre>
+</dialog>
+<div id="toast" role="status"></div>
+
+<footer>
+  <span>TokenForge · MIT · zero trackers, zero CDNs</span>
+  <span>Created by <a href="https://t.me/qyyur" rel="noopener">@qyyur</a> · <a href="https://github.com/iliyaghobady403-ops/tokenforge-skills">GitHub</a> · <a href="llms.txt">llms.txt</a></span>
+</footer>
+<script type="module" src="web/app.js"></script>
+</body>
+</html>

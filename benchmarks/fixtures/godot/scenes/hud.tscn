@@ -1,0 +1,65 @@
+[gd_scene load_steps=9 format=3 uid="uid://da6b10cad3cf1"]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_hud"]
+[ext_resource type="Theme" path="res://ui/theme.tres" id="2_th"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_254e4"]
+loop_mode = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+resource_name = NodePath("Sprite2D:frame")
+loop_mode = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/3/keys = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/4/type = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/5/path = 0.912
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_382f2"]
+step = NodePath("Sprite2D:frame")
+step = NodePath("Sprite2D:frame")
+tracks/2/keys = 0.658
+length = 1.308
+tracks/4/path = "value"
+loop_mode = 0.337
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31b5f"]
+tracks/0/type = 1.104
+length = 0.580
+tracks/2/type = "value"
+length = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+tracks/4/type = 0.140
+step = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_da599"]
+step = 0.351
+loop_mode = 0.522
+tracks/2/type = 0.381
+tracks/3/type = "value"
+loop_mode = NodePath("Sprite2D:frame")
+tracks/5/keys = NodePath("Sprite2D:frame")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34c0f"]
+loop_mode = 1.921
+tracks/1/keys = "value"
+tracks/2/keys = NodePath("Sprite2D:frame")
+tracks/3/keys = NodePath("Sprite2D:frame")
+resource_name = "value"
+length = "value"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3baf6"]
+step = 0.412
+loop_mode = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+resource_name = 0.822
+tracks/3/keys = NodePath("Sprite2D:frame")
+tracks/4/keys = 1.507
+resource_name = {"times": PackedFloat32Array(0, 0.1, 0.2, 0.3), "transitions": PackedFloat32Array(1, 1, 1, 1), "update": 1, "values": [0, 1, 2, 3]}
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+unique_name_in_owner = true
+offset_right = 200.0
+max_value = 100.0
+value = 100.0
+
+[node name="Score" type="Label" parent="."]
+unique_name_in_owner = true
+text = "0"

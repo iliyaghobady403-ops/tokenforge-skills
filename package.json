@@ -1,0 +1,52 @@
+{
+  "name": "tokenforge-skills",
+  "version": "1.0.0",
+  "description": "Benchmark-driven, token-efficient Agent Skills for Claude Code, Codex, Cursor, and Windsurf — including low-token Unity, Godot, and Unreal game development workflows.",
+  "type": "module",
+  "bin": {
+    "tokenforge": "bin/tokenforge.mjs"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "bench": "node benchmarks/run.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:ui": "node tests/ui-smoke.mjs",
+    "fixtures": "node benchmarks/fixtures/generate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "skills",
+    "skills-manifest.json",
+    "benchmarks",
+    "install.sh",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "windsurf",
+    "token-optimization",
+    "context-engineering",
+    "unity",
+    "godot",
+    "unreal-engine",
+    "llm",
+    "ai-agents"
+  ],
+  "author": "@qyyur (https://t.me/qyyur)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iliyaghobady403-ops/tokenforge-skills.git"
+  },
+  "homepage": "https://iliyaghobady403-ops.github.io/tokenforge-skills/"
+}
