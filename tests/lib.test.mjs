@@ -108,3 +108,11 @@ test("CLI list / show / inspect / install --dry-run", () => {
   assert.match(run("install", "delta-coding", "unity-lean", "--agent", "cursor", "--dry-run"), /\.cursor\/rules\/unity-lean\.mdc/);
   assert.match(run("benchmark"), /% saved/);
 });
+
+test("CLI inspect on a missing file exits 2 with a message, not a stack trace", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const r = spawnSync(process.execPath, ["bin/tokenforge.mjs", "inspect", "/definitely/missing.unity"], { encoding: "utf8" });
+  assert.equal(r.status, 2);
+  assert.match(r.stderr, /cannot read \/definitely\/missing\.unity \(ENOENT\)/);
+  assert.doesNotMatch(r.stderr, /at readFileSync/);
+});

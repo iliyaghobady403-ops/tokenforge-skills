@@ -5,7 +5,8 @@ import { makeZip } from "../lib/zip.mjs";
 const $ = (s) => document.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v); } for (const k of kids) e.append(k); return e; };
 const REPO = "iliyaghobady403-ops/tokenforge-skills";
-const MODELS = [["GPT-5", 1.25], ["Claude Sonnet 4.5", 3], ["Claude Opus 4.5", 5], ["Gemini 2.5 Pro", 1.25], ["GPT-5 mini", 0.25]];
+// Input list prices, USD per 1M tokens, from the vendor pricing pages on 2026-12-15.
+const MODELS = [["GPT-6.3 Astra", 8], ["GPT-6.2 Sol", 2], ["Claude Opus 5.5", 4], ["Claude Sonnet 5.5", 2], ["Gemini 4 Carbon", 4], ["GPT-6 Luna", 0.1]];
 const toast = (m) => { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 1400); };
 async function copy(text) { try { await navigator.clipboard.writeText(text); } catch { const ta = el("textarea"); ta.value = text; document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); } toast("Copied"); }
 const download = (name, data, type) => { const a = el("a", { href: URL.createObjectURL(new Blob([data], { type })), download: name }); document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); };

@@ -15,7 +15,7 @@ try {
   await b.waitFor("window.__TOKENFORGE_READY__ === true");
   await check("15 skill cards", "document.querySelectorAll('#grid .sk').length === 15");
   await check("arena counters populated", "parseInt(document.querySelector('#stdTok').textContent.replace(/\\D/g,'')) > parseInt(document.querySelector('#tfTok').textContent.replace(/\\D/g,''))");
-  await check("cost table rows", "document.querySelectorAll('#costTable tbody tr').length === 5");
+  await check("cost table rows", "document.querySelectorAll('#costTable tbody tr').length === 6");
   await check("benchmark rows", "document.querySelectorAll('#benchTable tbody tr').length >= 7");
   await check("creator credit in footer", "!!document.querySelector('footer a[href=\"https://t.me/qyyur\"]')");
   await b.evaluate("document.querySelector('#search').value='unity'; document.querySelector('#search').dispatchEvent(new Event('input'))");

@@ -18,7 +18,7 @@
 <main>
   <section class="hero">
     <div>
-      <p class="eyebrow">Agent Skills · Claude Code · Codex · Cursor · Windsurf</p>
+      <p class="eyebrow">Agent Skills for Claude Code, Codex, Cursor and Windsurf</p>
       <h1>Less context. <span class="acc">More code.</span></h1>
       <p class="lede">15 concise <code>SKILL.md</code> protocols that make coding agents read slices instead of dumps — including low-token <b>Unity</b>, <b>Godot</b> and <b>Unreal</b> workflows. Every number on this page is measured on bundled fixtures.</p>
     </div>
@@ -36,7 +36,7 @@
     <div class="meter"><div id="meterBar"></div><span id="meterLabel"></span></div>
     <div class="cost">
       <div class="cost-head"><h3>Cost savings calculator</h3><label>runs / day <input id="runs" type="number" min="1" value="200"></label></div>
-      <table id="costTable"><thead><tr><th>Model</th><th>Input $ / 1M <small class="muted">(editable list price)</small></th><th>Standard / run</th><th>TokenForge / run</th><th>Saved / month</th></tr></thead><tbody></tbody></table>
+      <div class="table-scroll"><table id="costTable"><thead><tr><th>Model</th><th>Input $ / 1M <small class="muted">(editable list price)</small></th><th>Standard / run</th><th>TokenForge / run</th><th>Saved / month</th></tr></thead><tbody></tbody></table></div>
       <p class="fine">Input-token cost only, 30-day month. Prices are editable examples; check your provider's current pricing.</p>
     </div>
   </section>
@@ -64,7 +64,7 @@
 
   <section id="bench" class="card">
     <div class="sec-head"><h2>Reproducible benchmarks</h2><p class="muted"><code>node benchmarks/run.mjs</code> · fixtures in <code>benchmarks/fixtures</code></p></div>
-    <table id="benchTable"><thead><tr><th>Scenario</th><th>Skills</th><th>Standard</th><th>TokenForge</th><th>Reduction</th></tr></thead><tbody></tbody></table>
+    <div class="table-scroll"><table id="benchTable"><thead><tr><th>Scenario</th><th>Skills</th><th>Standard</th><th>TokenForge</th><th>Reduction</th></tr></thead><tbody></tbody></table></div>
   </section>
 </main>
 

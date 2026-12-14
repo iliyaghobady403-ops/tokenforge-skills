@@ -15,7 +15,7 @@
     "fixtures": "node benchmarks/fixtures/generate.mjs"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "files": [
     "bin",

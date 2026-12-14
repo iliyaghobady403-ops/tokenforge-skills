@@ -23,7 +23,7 @@ Coding agents waste most of their context on the first few reads: whole Unity sc
 - **Measured, not claimed:** 7 reproducible scenarios, **98.2% fewer input tokens** overall (tiktoken `o200k_base`), 84–99% per scenario.
 - **Game dev first-class:** `unity-lean`, `godot-lean`, `unreal-lean` — no more megabyte `.unity` / `.tscn` / UBT logs in context.
 - **Works everywhere:** Claude Code skills, Codex skills, Cursor rules (`.mdc`), Windsurf rules, or a single `AGENTS.md`.
-- **Zero dependencies:** Node ≥ 18 CLI, vanilla-JS web app, no CDNs, no trackers.
+- **Zero dependencies:** Node ≥ 20 CLI, vanilla-JS web app, no CDNs, no trackers.
 
 ## Install
 

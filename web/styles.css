@@ -11,7 +11,7 @@ code{background:#1f1f23;border:1px solid var(--border);border-radius:6px;padding
 nav{display:flex;gap:18px}nav a{color:var(--muted)}nav a:hover{color:var(--text);text-decoration:none}nav .gh{color:var(--text);border:1px solid var(--border);padding:4px 10px;border-radius:8px}
 main{max-width:1320px;margin:0 auto;padding:22px 28px 10px}
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center;padding:8px 0 18px}
-.eyebrow{color:var(--acc2);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+.eyebrow{color:var(--acc2);font-size:14px;font-weight:500;margin:0 0 8px}
 h1{font-size:44px;line-height:1.05;margin:0 0 10px;letter-spacing:-.03em}.acc{color:var(--acc)}
 .lede{color:#d4d4d8;font-size:15px;max-width:620px;margin:0}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
@@ -57,3 +57,5 @@ dialog::backdrop{background:rgba(0,0,0,.65)}
 footer{max-width:1320px;margin:0 auto;padding:14px 28px 28px;display:flex;justify-content:space-between;color:var(--muted);font-size:12.5px;border-top:1px solid var(--border)}
 @media (max-width:900px){.hero,.duel,.bundle{grid-template-columns:1fr}h1{font-size:34px}nav a:not(.gh){display:none}#search{width:100%}.sec-head{flex-wrap:wrap}.picks{grid-template-columns:1fr}}
 .sk-meta{margin-top:8px;font-size:12px}.pk-tok{margin-left:auto;font-size:11.5px}
+
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -2px}.table-scroll table{min-width:520px}

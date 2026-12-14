@@ -63,7 +63,9 @@ function install() {
 function inspect() {
   const file = positional[0];
   if (!file) { console.error("usage: tokenforge inspect <file|->"); process.exit(2); }
-  const text = file === "-" ? readFileSync(0, "utf8") : readFileSync(file, "utf8");
+  let text;
+  try { text = file === "-" ? readFileSync(0, "utf8") : readFileSync(file, "utf8"); }
+  catch (e) { console.error("tokenforge inspect: cannot read " + file + " (" + (e.code || e.message) + ")"); process.exit(2); }
   const ext = file === "-" ? "" : extname(file).toLowerCase();
   let kind, lean;
   if ([".unity", ".prefab"].includes(ext)) { kind = "unity-lean"; lean = flag("guid") ? sliceByScript(text, flag("guid")) : sceneOutline(text); }
